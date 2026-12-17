@@ -1,0 +1,6 @@
+key.txt
+data/
+venv/
+__pycache__/
+chunks.json
+vecs.npy
