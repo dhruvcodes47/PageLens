@@ -1,4 +1,4 @@
-# Study Search
+# PageLens
 
 Multilingual semantic search over study material. Ask a question in English, Hindi or Marathi and get the matching pages from the PDFs, with file name and page number.
 
@@ -32,6 +32,7 @@ Limitations: only 9 PDF chapters were tested. Some answers are split across smal
 
 ## Running it
 First we need to install the python libraries pypdf numpy streamlit requests. The app can be run using the following commands:
+
 ```
 pip install pypdf numpy streamlit requests
 python ingest.py
