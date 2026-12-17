@@ -31,8 +31,9 @@ Hindi and Marathi questions find the English pages almost as well as English que
 Limitations: only 9 PDF chapters were tested. Some answers are split across small 800-character chunks, which causes misses. Vague queries return related but not exact pages. The hit check uses key terms, so it can be wrong in both directions.
 
 ## Running it
-```
 First we need to install the python libraries pypdf numpy streamlit requests. The app can be run using the following commands:
+```
+pip install pypdf numpy streamlit requests
 python ingest.py
 python build_index.py
 streamlit run app.py
