@@ -1,6 +1,4 @@
 key.txt
-data/
+cache/
 venv/
 __pycache__/
-chunks.json
-vecs.npy
